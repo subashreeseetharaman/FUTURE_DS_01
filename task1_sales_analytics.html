@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Business Sales Performance Analytics</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        h2 {
+            text-align: center;
+            color: #555;
+            margin-top: -10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+        th {
+            background: #2c3e50;
+            color: white;
+        }
+        .summary {
+            background: #fff;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>📊 Business Sales Performance Analytics</h1>
+<h2>Suba Solutions.Pvt.Ltd.</h2>
+
+<div class="summary">
+    <h3>Key Insights</h3>
+    <p><b>Total Revenue:</b> ₹<span id="totalRevenue"></span></p>
+    <p><b>Top Selling Product:</b> <span id="topProduct"></span></p>
+</div>
+
+<table>
+    <tr>
+        <th>Product</th>
+        <th>Region</th>
+        <th>Units Sold</th>
+        <th>Price (₹)</th>
+        <th>Revenue (₹)</th>
+    </tr>
+    <tr>
+        <td>Laptop</td>
+        <td>South</td>
+        <td>10</td>
+        <td>50000</td>
+        <td class="rev">500000</td>
+    </tr>
+    <tr>
+        <td>Mobile</td>
+        <td>North</td>
+        <td>20</td>
+        <td>20000</td>
+        <td class="rev">400000</td>
+    </tr>
+    <tr>
+        <td>Tablet</td>
+        <td>West</td>
+        <td>8</td>
+        <td>30000</td>
+        <td class="rev">240000</td>
+    </tr>
+</table>
+
+<script>
+    let revenues = document.getElementsByClassName("rev");
+    let total = 0;
+
+    for (let i = 0; i < revenues.length; i++) {
+        total += parseInt(revenues[i].innerText);
+    }
+
+    document.getElementById("totalRevenue").innerText = total;
+    document.getElementById("topProduct").innerText = "Laptop";
+</script>
+
+</body>
+</html>
